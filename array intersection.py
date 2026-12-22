@@ -1,0 +1,7 @@
+n=int(input("Enter the size od arr1: "))
+arr1=list(map(int, input().split()))
+n=int(input("Enter the size of arr2: "))
+arr2=list(map(int, input().split()))
+arr1=set(arr1)
+arr2=set(arr2)
+print(arr1&arr2)
